@@ -16,24 +16,24 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.46",
-    "ai": "^7.0.77",
-    "cap-widget": "^0.1.57",
-    "capjs-core": "^0.1.1",
+    "@ai-sdk/openai": "^4.0.125",
+    "ai": "^7.0.184",
+    "cap-widget": "^0.1.65",
+    "capjs-core": "^0.1.21",
     "cheerio": "^1.2.0",
     "next": "^16.4.5",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@playwright/test": "^1.62.1",
+    "@playwright/test": "^1.65.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.5",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5",
     "tsx": "4.23.15"
